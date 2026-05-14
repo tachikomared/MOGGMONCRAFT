@@ -8,7 +8,7 @@ Built by **TachikomaRed** & **smolemaru**.
 
 ## Play
 
-Live demo: [link]
+Live demo: https://moggmoncraft.vercel.app
 
 ## Run locally
 
